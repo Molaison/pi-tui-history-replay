@@ -1,0 +1,53 @@
+{
+  "name": "pi-tui-history-replay",
+  "version": "0.1.0",
+  "description": "Keep Pi's visible TUI transcript chronological across context compaction without restoring compacted turns to the model context.",
+  "type": "module",
+  "files": [
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "tui-history-replay.ts"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/tui-history-replay.test.ts",
+    "check": "npm run typecheck && npm test",
+    "prepublishOnly": "npm run check"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "tui",
+    "history",
+    "transcript",
+    "compaction"
+  ],
+  "author": "Molaison",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Molaison/pi-tui-history-replay.git"
+  },
+  "homepage": "https://github.com/Molaison/pi-tui-history-replay#readme",
+  "bugs": {
+    "url": "https://github.com/Molaison/pi-tui-history-replay/issues"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "0.81.1",
+    "@types/node": "24.10.0",
+    "typescript": "5.9.3"
+  },
+  "pi": {
+    "extensions": [
+      "./tui-history-replay.ts"
+    ]
+  }
+}
