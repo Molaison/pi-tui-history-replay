@@ -2,6 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/pi-tui-history-replay)](https://www.npmjs.com/package/pi-tui-history-replay)
 [![Pi package](https://img.shields.io/badge/Pi-package-6c5ce7)](https://pi.dev/packages/pi-tui-history-replay)
+[![license](https://img.shields.io/npm/l/pi-tui-history-replay)](https://github.com/Molaison/pi-tui-history-replay/blob/main/LICENSE)
 
 Keep Pi's visible transcript in chronological order across context compaction.
 
@@ -142,3 +143,7 @@ before installing third-party packages.
 This extension does not access the network, read or write project files, inject
 prompt text, or register model-callable tools. Its runtime work is limited to
 Pi session events and the in-memory TUI transcript builder.
+
+## License
+
+[MIT](./LICENSE) © Molaison

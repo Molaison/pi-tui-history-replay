@@ -6,6 +6,7 @@
   "files": [
     "README.md",
     "CHANGELOG.md",
+    "LICENSE",
     "tui-history-replay.ts"
   ],
   "scripts": {
@@ -24,6 +25,7 @@
     "compaction"
   ],
   "author": "Molaison",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Molaison/pi-tui-history-replay.git"
